@@ -124,10 +124,10 @@ if ficheiros:
         espera = len(df_f[df_f['Status'].str.contains("Espera", case=False, na=False)])
         andamento = len(df_f[df_f['Status'].str.contains("Andamento", case=False, na=False)])
         resolvido = len(df_f[df_f['Status'].str.contains("Resolvido", case=False, na=False)])
-        escalado = len(df_f[df_f['Status'].str.contains("Escalado", case=False, na=False)])
+        encerrado = len(df_f[df_f['Status'].str.contains("Encerrado", case=False, na=False)])
         
         
-        st.info(f"📋 Resumo Filtrado: Em espera {espera} | Em andamento {andamento} | Resolvido {resolvido} | Escalado {escalado} | Total {total}")
+        st.info(f"📋 Resumo Filtrado: Em espera {espera} | Em andamento {andamento} | Resolvido {resolvido} | Encerrado {encerrado} | Total {total}")
 
         # --- GRÁFICOS ---
         col1, col2 = st.columns(2)
